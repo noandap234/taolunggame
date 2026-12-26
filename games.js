@@ -73,6 +73,16 @@ const GAMES_DATA = [
     needsBridge: true,
     icon: 'icon.png',
   },
+   {
+    id: 'SwordRing',
+    title: 'Sword Ring',
+    desc: 'SwordRing',
+    repo: 'noandap234/SwordRing',
+    asset: 'SwordRing.exe',
+    exe: 'SwordRing.exe',
+    needsBridge: true,
+    icon: 'icon.png',
+  },
 ];
 
 const TAOLUNG_API = 'https://taolung-api.noandap234.workers.dev';
